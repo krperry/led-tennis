@@ -1,0 +1,20 @@
+[project]
+name = "led-tennis"
+version = "1.0.0"
+description = "Tennis with a ball of light like a handheld of 1980, and new games with running, for blind and sighted players"
+license = "MIT"
+requires-python = ">=3.10"
+dependencies = [
+    "accessible-output2",
+    "numpy",
+    "pygame-ce",
+]
+
+[dependency-groups]
+build = [
+    "pyinstaller>=6.22.3",
+]
+dev = ["pytest"]
+
+[tool.uv]
+package = false

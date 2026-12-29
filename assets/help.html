@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<title>LED Tennis help</title>
+<style>
+:root { color-scheme: light dark; }
+body { max-width: 44rem; margin: 0 auto; padding: 1.5rem;
+       font: 1.125rem/1.6 Arial, Helvetica, sans-serif; }
+h1, h2, h3 { line-height: 1.2; }
+h2 { margin-top: 2.2rem; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid; padding: .45rem .7rem; text-align: left;
+         vertical-align: top; }
+li { margin: .4rem 0; }
+</style>
+</head>
+<body>
+<main>
+<h1>LED Tennis help</h1>
+<nav aria-labelledby="contents">
+<h2 id="contents">On this page</h2>
+<ul>
+<li><a href="#start">Start</a></li>
+<li><a href="#how-to-play">How to play</a></li>
+<li><a href="#choose-a-game">Choose a game</a></li>
+<li><a href="#how-to-play-the-extended-games">How to play the extended games</a></li>
+<li><a href="#practice">Practice</a></li>
+<li><a href="#settings">Settings</a></li>
+<li><a href="#menus">Menus</a></li>
+<li><a href="#by-ear">Playing LED Tennis by ear</a></li>
+</ul>
+</nav>
+<p>Tennis for blind and sighted players. The original game plays like Entex's Electronic Tennis of 1980: an upright court with a ball of light, three buttons for each side, and a full set with deuce and advantage. You can play it entirely by ear, and both kinds of player play the same game by the same rules.</p>
+<p>In the extended games you also run from lane to lane and choose your shots. There is table tennis too.</p>
+<p>Play starts the original. To play the newer games, set Game type in the main menu to extended.</p>
+<h2 id="start">Start</h2>
+<p>On Windows, download the installer from the <a href="https://github.com/krperry/led-tennis/releases/latest">latest release</a> and run it. You do not need Python or an administrator password. The installer is not signed, so Windows may warn about it. If there is no release yet, run it from the source code.</p>
+<p>To run from the source code, install <a href="https://docs.astral.sh/uv/">uv</a> and use:</p>
+<pre><code>uv run main.py</code></pre>
+<p>It speaks through JAWS, NVDA or another running screen reader, and uses Windows speech if there is none. Stereo headphones are best, but one ear or one speaker is enough.</p>
+<p>New to the game? Open Help, then Learn the sounds. <a href="#by-ear">ACCESSIBILITY.md</a> teaches the game by ear.</p>
+<h2 id="how-to-play">How to play</h2>
+<p>This plays like Entex's Electronic Tennis of 1980. You are at the near end, and the computer or another person at the far end. Each side has three buttons: left, middle and right.</p>
+<p>To serve, press the button of the side where the ball waits: at first Right Arrow. The ball goes up. When it lights again and beeps, press the same button once more. Too early goes into the net, and too late is out. You have two tries.</p>
+<p>When the ball comes, press the button for its part of the court: Left Arrow, Down Arrow for the middle, or Right Arrow. For blind players low ticks mean left, middle ones the middle, and high ones right.</p>
+<p>Ticks are full and round when the ball is in your half. You may hit it at any light there. It is easiest at your end, where you hear three quick beeps. Near the net the time is very short, but the other side has less time too. Early is a net ball and late is out.</p>
+<p>Points are love, 15, 30 and 40. At deuce you need a lead of two. Six games with a lead of two win the set. The serve changes after each game.</p>
+<p>Two players sit at one keyboard. The far side has A, X and D. In doubles the lanes at the sides count too, and four can play: each one takes a button, and both the middle one. PRO is faster than AM.</p>
+<table><thead><tr><th scope="col">Key</th><th scope="col">What it does</th></tr></thead><tbody><tr><th scope="row">Left Arrow</th><td>The left button</td></tr>
+<tr><th scope="row">Down Arrow, Up Arrow, Space or Enter</th><td>The middle button</td></tr>
+<tr><th scope="row">Right Arrow</th><td>The right button</td></tr>
+<tr><th scope="row">A, X and D</th><td>The buttons of the far side, for two players</td></tr>
+<tr><th scope="row">S</th><td>The points</td></tr>
+<tr><th scope="row">G</th><td>The games</td></tr>
+<tr><th scope="row">W</th><td>Where the ball is</td></tr></tbody></table>
+<p>These keys work in every game:</p>
+<table><thead><tr><th scope="col">Key</th><th scope="col">What it does</th></tr></thead><tbody><tr><th scope="row">R</th><td>What happened last</td></tr>
+<tr><th scope="row">Backspace</th><td>The last message again</td></tr>
+<tr><th scope="row">F1</th><td>What to do now. Press it again for the full help page.</td></tr>
+<tr><th scope="row">Escape</th><td>Stop the game and open the game menu</td></tr></tbody></table>
+<p>The question keys never change the game. The mouse can press the keys and cards in the picture, but is never needed.</p>
+<h2 id="choose-a-game">Choose a game</h2>
+<p>The main menu has Play, Game type, the game, Options, High scores, Settings and Help. The game remembers what you chose, also the next time you start it.</p>
+<p>Game type is original or extended.</p>
+<h3 id="the-original-game">The original game</h3>
+<p>Options:</p>
+<ul><li><strong>Players:</strong> 1, against the computer; 2, or 4 in doubles. At first 1, against the computer. Against the computer, or two at one keyboard.</li>
+<li><strong>Skill:</strong> AM; PRO. At first AM. In the original: AM, or PRO with a faster ball.</li>
+<li><strong>Court:</strong> singles; doubles. At first singles. In the original, for two or four players: singles, or doubles with the lanes at the sides.</li></ul>
+<h3 id="the-extended-games">The extended games</h3>
+<ul><li><strong>Short game:</strong> the first with 7 points, and a lead of two</li>
+<li><strong>Short set:</strong> three games, with a tie-break</li>
+<li><strong>Full set:</strong> six games, with a tie-break</li>
+<li><strong>Table tennis:</strong> the first with 11 points, and a lead of two</li></ul>
+<p>Options:</p>
+<ul><li><strong>Players:</strong> 1, against the computer; 2, or 4 in doubles. At first 1, against the computer. Against the computer, or two at one keyboard.</li>
+<li><strong>Computer players:</strong> easy; regular; hard. At first regular. In the new games: how often the computer misses, and how well it aims.</li>
+<li><strong>Ball speed:</strong> slow; regular; fast. At first slow. In the new games.</li>
+<li><strong>Practice:</strong> Return practice.</li></ul>
+<h2 id="how-to-play-the-extended-games">How to play the extended games</h2>
+<p>In these games you run. There are five lanes. Left and Right Arrow take you one lane to the side, and Space hits the ball straight. You must stand in the lane where the ball arrives.</p>
+<p>When the other side hits, a falling tone tells you at once the lane where the ball will arrive: low is left and high is right. The same place is marked in the picture. Your own steps make a thin beep of the same height, so go until the two are alike.</p>
+<p>Then three quick beeps say that the ball is at your end: hit it. If you hit the air, your racket needs a moment.</p>
+<p>Z hits two lanes to the left, and C two lanes to the right. X is a power shot: faster, and the computer misses it more often. V is a lob: slow, and it lands in any lane.</p>
+<p>The short game goes to 7 points and table tennis to 11, both with a lead of two, and the serve changes after every two points. The short set goes to 3 games and the full set to 6, with a tie-break to 7 points.</p>
+<p>Two players: the near side runs with Left and Right Arrow, hits straight with Up Arrow, and away from the other player with Down Arrow. The far side runs with A and D, and hits with F and R.</p>
+<table><thead><tr><th scope="col">Key</th><th scope="col">What it does</th></tr></thead><tbody><tr><th scope="row">Left and Right Arrow</th><td>Run one lane, or A and D alone</td></tr>
+<tr><th scope="row">Space, Enter or Up Arrow</th><td>Hit straight, and serve</td></tr>
+<tr><th scope="row">Z and C</th><td>Hit to the left and to the right</td></tr>
+<tr><th scope="row">X</th><td>A power shot</td></tr>
+<tr><th scope="row">V</th><td>A lob</td></tr>
+<tr><th scope="row">Down Arrow</th><td>Hit away from the other player</td></tr>
+<tr><th scope="row">F and R</th><td>Far side: hit straight, and away</td></tr>
+<tr><th scope="row">S</th><td>The points</td></tr>
+<tr><th scope="row">G</th><td>The games</td></tr>
+<tr><th scope="row">W</th><td>Where you and the ball are</td></tr></tbody></table>
+<h2 id="practice">Practice</h2>
+<p>Practice is in Options, when Game type is extended.</p>
+<ul><li><strong>Return practice:</strong> ten balls to return</li></ul>
+<h2 id="settings">Settings</h2>
+<p>The game remembers your choices and high scores in <code>%APPDATA%\LED Tennis</code>.</p>
+<ul><li>Sounds for blind players: on or off. When off, a game has only the game sounds and no speech. Then it plays like the handheld.</li>
+<li>Game sounds: on or off. These are all the other sounds in a game.</li>
+<li>Announcements: full, short or off</li>
+<li>Speakers: stereo or mono</li>
+<li>Volumes: a master volume and one for each kind of sound. Each can be turned off.</li>
+<li>Display: brightness, high contrast, full screen. The window can be any size.</li>
+<li>Opening announcement: on, off, or play it now</li>
+<li>Try the sound device again: if it did not open at the start</li>
+<li>Restore the default settings: asks first</li></ul>
+<p>Settings change what you hear and see. They never make the game easier. Your screen reader sets the volume of the speech.</p>
+<h2 id="menus">Menus</h2>
+<p>Use Up and Down Arrow or Tab, then Enter or Right Arrow. Left Arrow or Escape goes back. The mouse also works. Leaving the window stops the game, and three ticks count you in when you go on.</p>
+<h2 id="by-ear">Playing LED Tennis by ear</h2>
+<p>You need no sight, no stereo and no fast speech to play. The sounds and the picture show the same game at the same moment. Neither tells more than the other, and playing by ear is not an easier game.</p>
+<h3 id="the-first-game-by-ear">The first game by ear</h3>
+<ol><li>Choose Play. The game says which arrow serves, at first Right Arrow. Press it: the ball goes up. Press it again at the high beep.</li>
+<li>When the ball comes back you hear ticks. Low is left, middle is the middle, and high is right. They also come from that side.</li>
+<li>The ticks get full and round when the ball is in your half. At your end you hear three quick beeps: press Left, Down or Right Arrow.</li>
+<li>The game tells each point and the score. S tells the points again, and G the games.</li>
+<li>In the new games a falling tone tells the lane where the ball will arrive. Run there with Left and Right Arrow. Your steps beep with the height of the lane. Hit with Space at the three beeps.</li></ol>
+<p>F1 tells you what to do at any time.</p>
+<p>T</p>
+<p>h</p>
+<p>e</p>
+<p>h</p>
+<p>e</p>
+<p>i</p>
+<p>g</p>
+<p>h</p>
+<p>t</p>
+<p>s</p>
+<p>a</p>
+<p>l</p>
+<p>o</p>
+<p>n</p>
+<p>e</p>
+<p>a</p>
+<p>r</p>
+<p>e</p>
+<p>e</p>
+<p>n</p>
+<p>o</p>
+<p>u</p>
+<p>g</p>
+<p>h</p>
+<p>,</p>
+<p>s</p>
+<p>o</p>
+<p>t</p>
+<p>h</p>
+<p>i</p>
+<p>s</p>
+<p>a</p>
+<p>l</p>
+<p>s</p>
+<p>o</p>
+<p>w</p>
+<p>o</p>
+<p>r</p>
+<p>k</p>
+<p>s</p>
+<p>w</p>
+<p>i</p>
+<p>t</p>
+<p>h</p>
+<p>o</p>
+<p>n</p>
+<p>e</p>
+<p>e</p>
+<p>a</p>
+<p>r</p>
+<p>.</p>
+<h3 id="the-sounds">The sounds</h3>
+<p>Learn the sounds, in Help, plays each of them. Sound quiz tests you.</p>
+<table><thead><tr><th scope="col">What it is</th><th scope="col">What you hear</th></tr></thead><tbody><tr><th scope="row">The ball in your half</th><td>A round tick; low is left and high is right</td></tr>
+<tr><th scope="row">The ball in the other half</th><td>The same, short and quiet</td></tr>
+<tr><th scope="row">The ball is at your end</th><td>Three quick beeps in the height of its lane</td></tr>
+<tr><th scope="row">Where it will arrive (new games)</th><td>A falling tone that ends at the height of the lane</td></tr>
+<tr><th scope="row">Your step (new games)</th><td>A thin beep in the height of your lane</td></tr>
+<tr><th scope="row">The rackets</th><td>A knock, low for the near side and high for the far side</td></tr>
+<tr><th scope="row">The ball goes up to serve</th><td>A rising slide</td></tr>
+<tr><th scope="row">Serve now</th><td>A high beep</td></tr>
+<tr><th scope="row">Net</th><td>A rustle and a low buzz</td></tr>
+<tr><th scope="row">Out</th><td>A rising slide and a low buzz</td></tr>
+<tr><th scope="row">Missed</th><td>A falling slide</td></tr>
+<tr><th scope="row">You hit the air</th><td>A soft swish</td></tr>
+<tr><th scope="row">A point</th><td>Two notes, up for you and down for the other side</td></tr>
+<tr><th scope="row">A game</th><td>Three notes, up or down</td></tr></tbody></table>
+<h3 id="one-ear-or-one-speaker">One ear or one speaker</h3>
+<p>Nothing depends on a side, so mono and stereo tell you the same.</p>
+<h3 id="braille-and-tactile-displays">Braille and tactile displays</h3>
+<p>Everything that is spoken goes through your screen reader, which can also show it in braille. The question keys give the whole state of the game in words, so a one-line display is enough. No key ever has to be held down. This has not been tried with a Monarch or any other device.</p>
+<h3 id="speech">Speech</h3>
+<p>The game speaks through JAWS, NVDA or another running screen reader, or else Windows speech. Settings, then Announcements, has full, short and off. Off keeps what you must act on. Backspace says the last message again, and R tells what happened before it.</p>
+<h3 id="if-something-is-wrong">If something is wrong</h3>
+<ul><li><strong>No sounds:</strong> open Settings and choose Try the sound device again. Then look at Sounds for blind players, Game sounds and the master volume.</li>
+<li><strong>No speech:</strong> make sure your screen reader is running, and that Sounds for blind players is on.</li>
+<li><strong>One sound hides another:</strong> turn that kind of sound down under Settings, then Volumes.</li>
+<li><strong>Lost in a game:</strong> press Escape. Everything stops, and stays stopped until you go on.</li></ul>
+<h3 id="what-has-not-been-tested">What has not been tested</h3>
+<p>The automatic tests check that sounds and words match the game. When this was written, no blind person had tested version 1.0.0. Nor had it been tried with each screen reader or a braille display, or by a person judging whether the sounds are pleasant and easy to tell apart. Please report what you find at <a href="https://github.com/krperry/led-tennis/issues">the project's issues page</a>.</p>
+</main>
+</body>
+</html>
