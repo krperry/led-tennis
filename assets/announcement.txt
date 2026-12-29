@@ -1,4 +1,4 @@
-Welcome to LED Tennis! Throw the ball up, wait for the beep, and serve. Then
-listen where it comes back. Game, set and match are waiting for you.
+Welcome to LED Tennis! Throw the ball up, serve, and be ready when it comes
+back. Game, set and match are waiting for you.
 
 Your serve!
